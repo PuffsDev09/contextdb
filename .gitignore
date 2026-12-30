@@ -1,0 +1,50 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python, pruebas e instalación
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Configuración local y credenciales
+.env
+.env.*
+!.env.example
+*.local.toml
+credentials.json
+secrets.*
+*.key
+*.pem
+
+# Datos locales, índices y modelos
+contextdb-memory/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+indexes/
+indices/
+*.faiss
+*.index
+models/
+*.safetensors
+*.onnx
+*.gguf
+
+# Temporales
+tmp/
+temp/
+*.tmp
+*.temp
+*.log
+*.bak
+*~
